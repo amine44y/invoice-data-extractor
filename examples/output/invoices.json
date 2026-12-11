@@ -1,0 +1,44 @@
+[
+  {
+    "source_file": "invoice_en.txt",
+    "invoice_number": "INV-2026-0142",
+    "invoice_date": "2026-12-01",
+    "supplier": "Atlas Office Supplies",
+    "customer": "Northwind Trading",
+    "currency": "USD",
+    "subtotal": "1250",
+    "tax": "237.5",
+    "total": "1487.5",
+    "due_date": "2026-12-31",
+    "confidence": 100,
+    "needs_review": "no"
+  },
+  {
+    "source_file": "invoice_fr.txt",
+    "invoice_number": "F-2026-0891",
+    "invoice_date": "2026-12-05",
+    "supplier": "Sahara Distribution",
+    "customer": "Café El Baraka",
+    "currency": "DZD",
+    "subtotal": "48500",
+    "tax": "9215",
+    "total": "57715",
+    "due_date": "2027-01-04",
+    "confidence": 100,
+    "needs_review": "no"
+  },
+  {
+    "source_file": "invoice_ar.txt",
+    "invoice_number": "DZ-2026-3310",
+    "invoice_date": "2026-12-08",
+    "supplier": "مؤسسة النور للتجهيزات",
+    "customer": "مطعم الأصالة",
+    "currency": "DZD",
+    "subtotal": "36000",
+    "tax": "6840",
+    "total": "45000",
+    "due_date": "",
+    "confidence": 96,
+    "needs_review": "yes"
+  }
+]

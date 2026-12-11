@@ -1,0 +1,4 @@
+source_file,invoice_number,invoice_date,supplier,customer,currency,subtotal,tax,total,due_date,confidence,needs_review
+invoice_en.txt,INV-2026-0142,2026-12-01,Atlas Office Supplies,Northwind Trading,USD,1250,237.5,1487.5,2026-12-31,100,no
+invoice_fr.txt,F-2026-0891,2026-12-05,Sahara Distribution,Café El Baraka,DZD,48500,9215,57715,2027-01-04,100,no
+invoice_ar.txt,DZ-2026-3310,2026-12-08,مؤسسة النور للتجهيزات,مطعم الأصالة,DZD,36000,6840,45000,,96,yes
