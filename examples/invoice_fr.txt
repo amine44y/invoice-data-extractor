@@ -1,0 +1,15 @@
+FACTURE
+
+Numéro de facture : F-2026-0891
+Date de facture : 05/12/2026
+Date d'échéance : 04/01/2027
+Fournisseur : Sahara Distribution
+Client : Café El Baraka
+
+Articles
+- Gobelets carton x 500
+- Serviettes x 200
+
+Total HT : 48 500,00 DA
+TVA : 9 215,00 DA
+Total TTC : 57 715,00 DA
