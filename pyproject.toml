@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "invoice-data-extractor"
+version = "0.1.0"
+description = "Extract structured data from English, French, and Arabic invoice text and PDFs into CSV and JSON."
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [{ name = "Amine" }]
+keywords = ["invoice", "data-extraction", "csv", "pdf", "accounting", "automation"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "License :: OSI Approved :: MIT License",
+    "Topic :: Office/Business :: Financial :: Accounting",
+]
+
+[project.optional-dependencies]
+pdf = ["pypdf>=4.0"]
+
+[project.scripts]
+invoice-extractor = "invoice_data_extractor.cli:main"
+
+[tool.setuptools]
+packages = ["invoice_data_extractor"]

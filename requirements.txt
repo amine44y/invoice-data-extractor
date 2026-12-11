@@ -1,0 +1,3 @@
+# Optional: only needed to extract text from PDF invoices.
+# TXT invoices work with the Python standard library alone.
+pypdf>=4.0
